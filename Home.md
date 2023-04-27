@@ -3,8 +3,7 @@ Moar stuff
 ## Other
 
 # part 3
-[boop](./boop)
-[boop.md](./boop.md)
+[test.scala](test.scala)
 
 #### section 4
 #### part 54
