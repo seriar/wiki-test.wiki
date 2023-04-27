@@ -1,8 +1,5 @@
-asdf
-asdf
-asdfasd
-adsf
-This is a wiki home now!
+Moar stuff
+# This is a wiki home now!
 asdfsafd
 
 Let's update something here?
