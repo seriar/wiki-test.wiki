@@ -3,7 +3,8 @@ Moar stuff
 ## Other
 
 # part 3
-
+[sidebar](./_Sidebar)
+[sidebar.md](./_Sidebar.md)
 
 #### section 4
 #### part 54
