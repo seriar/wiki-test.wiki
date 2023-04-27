@@ -6,7 +6,7 @@ Let's update something here?
 
 How about now?
 
-[Sidebar](https://raw.githubusercontent.com/wiki/seriar/wiki-test/_Sidebar.md)
+[Sidebar](./Some-other-page)
 and more
 
 Let's change this stuff as well
