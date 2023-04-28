@@ -1,4 +1,4 @@
-# Can i Sync back?
+# Can i Sync back some?
 
 Moar stuff 
 # This is a wiki home now!
